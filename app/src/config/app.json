@@ -1,0 +1,13 @@
+{
+  "appName": "Steep",
+  "currency": { "name": "Dolar", "lower": "dolar", "symbol": "$" },
+  "defaults": {
+    "timezone": "Europe/Istanbul",
+    "provinceId": 34,
+    "roomWidthM": 3.5,
+    "roomDepthM": 3,
+    "scenery": "istanbul"
+  },
+  "weather": { "refreshMinutes": 30, "provider": "open-meteo" },
+  "render": { "stopMotionFps": 12 }
+}

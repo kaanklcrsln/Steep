@@ -1,0 +1,351 @@
+{
+  "skin": [
+    "#F6D7C3",
+    "#EBC0A0",
+    "#D9A27E",
+    "#B97C5A",
+    "#8E5A3E",
+    "#5E3A28"
+  ],
+  "hairStyle": [
+    {
+      "id": "kisa",
+      "name": "Kısa"
+    },
+    {
+      "id": "kivircik",
+      "name": "Kıvırcık"
+    },
+    {
+      "id": "topuz",
+      "name": "Topuz"
+    },
+    {
+      "id": "uzun",
+      "name": "Uzun"
+    },
+    {
+      "id": "kel",
+      "name": "Kel"
+    }
+  ],
+  "hairColor": [
+    "#2B2530",
+    "#5A3A2A",
+    "#8B5A3C",
+    "#C98E4F",
+    "#D9A441",
+    "#7B4B6A"
+  ],
+  "eyes": [
+    {
+      "id": "yuvarlak",
+      "name": "Yuvarlak"
+    },
+    {
+      "id": "uykulu",
+      "name": "Uykulu"
+    },
+    {
+      "id": "kocaman",
+      "name": "Kocaman"
+    }
+  ],
+  "top": [
+    {
+      "id": "tisort",
+      "name": "Tişört"
+    },
+    {
+      "id": "kazak",
+      "name": "Kazak"
+    },
+    {
+      "id": "kapusonlu",
+      "name": "Kapüşonlu"
+    }
+  ],
+  "bottom": [
+    {
+      "id": "pantolon",
+      "name": "Pantolon"
+    },
+    {
+      "id": "sort",
+      "name": "Şort"
+    },
+    {
+      "id": "etek",
+      "name": "Etek"
+    }
+  ],
+  "clothColor": [
+    "#E8834A",
+    "#4F8A8B",
+    "#3B4A6B",
+    "#8A9A5B",
+    "#C8553D",
+    "#D9A441",
+    "#7B4B6A",
+    "#EDE0CC",
+    "#2B2530"
+  ],
+  "glasses": [
+    {
+      "id": "yok",
+      "name": "Yok"
+    },
+    {
+      "id": "yuvarlak",
+      "name": "Yuvarlak"
+    },
+    {
+      "id": "kare",
+      "name": "Kare"
+    }
+  ],
+  "hat": [
+    {
+      "id": "yok",
+      "name": "Yok"
+    },
+    {
+      "id": "bere",
+      "name": "Bere"
+    },
+    {
+      "id": "kep",
+      "name": "Kep"
+    }
+  ],
+  "shoes": [
+    {
+      "id": "klasik",
+      "name": "Klasik"
+    },
+    {
+      "id": "spor",
+      "name": "Spor"
+    },
+    {
+      "id": "bot",
+      "name": "Bot"
+    }
+  ],
+  "skinTones": [
+    {
+      "hex": "#FBE6DA",
+      "name": "Fildişi"
+    },
+    {
+      "hex": "#F6D7C3",
+      "name": "Porselen"
+    },
+    {
+      "hex": "#EBC0A0",
+      "name": "Şeftali"
+    },
+    {
+      "hex": "#E0AE88",
+      "name": "Buğday"
+    },
+    {
+      "hex": "#D9A27E",
+      "name": "Bal"
+    },
+    {
+      "hex": "#C68B62",
+      "name": "Tarçın"
+    },
+    {
+      "hex": "#B97C5A",
+      "name": "Karamel"
+    },
+    {
+      "hex": "#9E6545",
+      "name": "Fındık"
+    },
+    {
+      "hex": "#8E5A3E",
+      "name": "Kestane"
+    },
+    {
+      "hex": "#6F4430",
+      "name": "Kakao"
+    },
+    {
+      "hex": "#5E3A28",
+      "name": "Kahve"
+    },
+    {
+      "hex": "#4A2E21",
+      "name": "Bitter"
+    }
+  ],
+  "hairTones": [
+    {
+      "hex": "#2B2530",
+      "name": "Siyah"
+    },
+    {
+      "hex": "#5A3A2A",
+      "name": "Koyu kahve"
+    },
+    {
+      "hex": "#8B5A3C",
+      "name": "Kumral"
+    },
+    {
+      "hex": "#C98E4F",
+      "name": "Açık kumral"
+    },
+    {
+      "hex": "#D9A441",
+      "name": "Sarı"
+    },
+    {
+      "hex": "#E6D3A3",
+      "name": "Platin"
+    },
+    {
+      "hex": "#A0462E",
+      "name": "Kızıl"
+    },
+    {
+      "hex": "#9A9A9E",
+      "name": "Kır"
+    },
+    {
+      "hex": "#7B4B6A",
+      "name": "Mürdüm"
+    },
+    {
+      "hex": "#5E8FB8",
+      "name": "Gök mavisi"
+    },
+    {
+      "hex": "#D77FA1",
+      "name": "Pembe"
+    },
+    {
+      "hex": "#6E9E6A",
+      "name": "Yosun"
+    }
+  ],
+  "clothTones": [
+    {
+      "hex": "#E8834A",
+      "name": "Mandalina"
+    },
+    {
+      "hex": "#C8553D",
+      "name": "Kiremit"
+    },
+    {
+      "hex": "#D9A441",
+      "name": "Hardal"
+    },
+    {
+      "hex": "#8A9A5B",
+      "name": "Zeytin"
+    },
+    {
+      "hex": "#4F8A8B",
+      "name": "Deniz"
+    },
+    {
+      "hex": "#6B8FB5",
+      "name": "Kot mavisi"
+    },
+    {
+      "hex": "#3B4A6B",
+      "name": "Gece mavisi"
+    },
+    {
+      "hex": "#7B4B6A",
+      "name": "Mürdüm"
+    },
+    {
+      "hex": "#B5838D",
+      "name": "Gül kurusu"
+    },
+    {
+      "hex": "#5C4033",
+      "name": "Çikolata"
+    },
+    {
+      "hex": "#EDE0CC",
+      "name": "Krem"
+    },
+    {
+      "hex": "#2B2530",
+      "name": "Mürekkep"
+    }
+  ],
+  "moreTones": [
+    {
+      "hex": "#F2C14E",
+      "name": "Limon"
+    },
+    {
+      "hex": "#E9C46A",
+      "name": "Saman"
+    },
+    {
+      "hex": "#BC6C25",
+      "name": "Bakır"
+    },
+    {
+      "hex": "#E07A5F",
+      "name": "Mercan"
+    },
+    {
+      "hex": "#F4A6A6",
+      "name": "Pudra"
+    },
+    {
+      "hex": "#9BC1BC",
+      "name": "Mint"
+    },
+    {
+      "hex": "#81B29A",
+      "name": "Ada çayı"
+    },
+    {
+      "hex": "#606C38",
+      "name": "Yosun yeşili"
+    },
+    {
+      "hex": "#2A9D8F",
+      "name": "Turkuaz"
+    },
+    {
+      "hex": "#A8DADC",
+      "name": "Buz mavisi"
+    },
+    {
+      "hex": "#8D99AE",
+      "name": "Gri mavi"
+    },
+    {
+      "hex": "#3D405B",
+      "name": "Arduvaz"
+    },
+    {
+      "hex": "#283618",
+      "name": "Orman"
+    },
+    {
+      "hex": "#FEFAE0",
+      "name": "Kırık beyaz"
+    },
+    {
+      "hex": "#9A9A9E",
+      "name": "Gri"
+    },
+    {
+      "hex": "#1A1620",
+      "name": "Gece"
+    }
+  ]
+}

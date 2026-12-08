@@ -1,0 +1,68 @@
+{
+  "common": { "skip": "Atla", "next": "Devam", "back": "Geri", "done": "Tamam", "close": "Kapat", "cancel": "Vazgeç", "on": "Açık", "off": "Kapalı", "minutes": "{n} dk", "save": "Kaydet" },
+  "onboarding": {
+    "welcomeTitle": "{app}",
+    "welcome1": "Kilden bir oda, kilden bir sen.",
+    "welcome2": "Penceren, kendi şehrinin havasını ve saatini gösterir.",
+    "welcome3": "Pomodoro ile çalış, her turda kazandığınla odanı döşe.",
+    "start": "Başlayalım",
+    "locTitle": "Penceren nereye baksın?",
+    "locBody": "Pencerende kendi havanı görmek için konumunu soruyoruz. Konumun il düzeyine yuvarlanır, sadece hava durumu ile gün doğumu ve batımı için kullanılır, hiçbir sunucuya hassas konum gönderilmez.",
+    "locAllow": "Konumumu kullan",
+    "locPick": "Listeden il seçeceğim",
+    "locFound": "{il} olarak ayarlandı.",
+    "locDenied": "Konum izni verilmedi. Listeden ilini seç.",
+    "locSearch": "İl ara",
+    "tzTitle": "Saat dilimi",
+    "tzBody": "Işık, hatırlatmalar ve istatistikler bu saate göre çalışır.",
+    "tzDetected": "Cihazından algılanan: {tz}",
+    "notifTitle": "Bildirimler",
+    "notifBody": "Pomodoro turu bittiğinde sana haber verebilmek için bildirim izni istiyoruz. İzin vermesen de uygulama çalışır.",
+    "notifAllow": "Bildirimlere izin ver",
+    "notifGranted": "Bildirimler açık.",
+    "notifDenied": "Bildirim izni yok. Hatırlatmalar sadece uygulama açıkken görünür.",
+    "avatarTitle": "Kilden kendini yap",
+    "roomTitle": "Odanın ölçüleri",
+    "roomBody": "Zemin 50 cm'lik karelere bölünür. Eşyalar gerçek ölçüleriyle yerleşir.",
+    "width": "En",
+    "depth": "Boy",
+    "finish": "Odaya gir"
+  },
+  "screen": { "title": "Bilgisayar", "close": "Ekrandan kalk", "article": "Makale", "youtube": "YouTube", "search": "Wikipedia'da ara", "random": "Rastgele makale", "results": "Sonuçlar", "back": "Sonuçlar", "openWiki": "Wikipedia'da aç", "loading": "Yükleniyor", "error": "Bağlantı kurulamadı, tekrar dene", "noResults": "Sonuç yok", "emptyTitle": "Ne okumak istersin?", "emptyBody": "Bir kategori seç, oradan gerçek bir makalenin özeti gelsin. Ya da yukarıdan bir konu ara.", "categories": "Kategoriler", "backSummary": "Özete dön", "readFull": "Tamamını oku", "another": "Başka bir tane", "license": "Kaynak: Wikipedia, CC BY-SA 4.0", "ytPlaceholder": "YouTube linki yapıştır", "ytOpen": "Aç", "ytInvalid": "Bu bir YouTube linki değil", "ytTitle": "Bir YouTube linki yapıştır", "ytBody": "Video ya da playlist linkini yukarıdaki kutuya yapıştır, Aç'a bas. Video çalınca lofi radyo susar." },
+  "spotify": { "connect": "Spotify bağla", "title": "Spotify", "body": "Spotify'da bir playlist, albüm ya da şarkıda Paylaş → Bağlantıyı kopyala, buraya yapıştır. Spotify'a bu tarayıcıda giriş yaptıysan tam şarkılar çalar, yoksa 30 saniyelik önizlemeler.", "placeholder": "https://open.spotify.com/playlist/…", "save": "Bağla", "invalid": "Bu bir Spotify linki değil", "change": "Linki değiştir", "backToLofi": "Lofi radyoya dön", "useSpotify": "Spotify'a geç" },
+  "market": { "title": "Market", "open": "Marketi aç", "furniture": "Mobilya", "paint": "Boya", "buy": "Al", "owned": "Sende", "notEnough": "Yetersiz bakiye, {price} gerekiyor", "bought": "{name} odana yerleşti, sürükleyip taşıyabilirsin", "noSpace": "{name} depoya eklendi, odada boş yer yok", "inRoom": "Odanda {n}", "earnHint": "Her tamamlanan odak turu {amount} kazandırır", "balance": "Bakiye" },
+  "paint": { "floor": "Zemin", "wall": "Duvar", "hint": "Zemine ya da duvara tıklayarak da boyayabilirsin. Üzerine gel, odada önizle. Bir kez alınan kaplama hep senin" },
+  "studio": { "hint": "Değiştirmek istediğin yere dokun", "pick": "Karakterde bir yere dokun ya da yukarıdan bir bölge seç.", "hair": "Saç", "hairStyle": "Saç modeli", "hairColor": "Saç rengi", "face": "Yüz", "skin": "Ten rengi", "skinRegion": "Ten", "eyes": "Gözler", "eyeShape": "Göz şekli", "top": "Üst", "bottom": "Alt", "shoes": "Ayakkabı", "acc": "Aksesuar", "glasses": "Gözlük", "hat": "Şapka", "color": "Renk", "moreColors": "Diğer renkler", "fewerColors": "Daha az", "undo": "Geri al", "redo": "Yinele", "random": "Rastgele", "randomTab": "{tab} için rastgele", "randomized": "Rastgele bir görünüm seçildi", "save": "Kaydet", "saved": "Karakter kaydedildi", "unsavedTitle": "Değişiklikler kaydedilmedi", "unsavedBody": "Çıkılsın mı? Yaptığın değişiklikler kaybolur.", "discard": "Kaydetmeden çık" },
+  "avatar": { "title": "Karakterin", "skin": "Ten", "hairStyle": "Saç", "hairColor": "Saç rengi", "eyes": "Gözler", "top": "Üst", "topColor": "Üst rengi", "bottom": "Alt", "bottomColor": "Alt rengi", "glasses": "Gözlük", "hat": "Şapka" },
+  "hud": {
+    "sidebar": "Kenar çubuğu", "room": "Oda", "window": "Pencere",
+    "edit": "Düzenle", "editDone": "Bitti", "rotateL": "Odayı sola döndür", "rotateR": "Odayı sağa döndür",
+    "zoomIn": "Yakınlaştır", "zoomOut": "Uzaklaştır", "settings": "Ayarlar", "stats": "İstatistik",
+    "offline": "Çevrimdışı"
+  },
+  "pomodoro": {
+    "title": "Pomodoro",
+    "focus": "Odak", "short": "Kısa mola", "long": "Uzun mola", "idle": "Hazır",
+    "goalPrompt": "Bu turda ne yapacaksın?", "goalPlaceholder": "ör. Türev konusunu bitir",
+    "start": "Odağı başlat", "pause": "Duraklat", "resume": "Devam et", "cancel": "Turu iptal et", "skipBreak": "Molayı atla", "startBreak": "Molaya başla",
+    "round": "Tur {n}/{total}", "goalDone": "Hedef tamam mı?", "yes": "Evet", "no": "Hayır",
+    "finishedTitle": "Tur bitti", "finishedBody": "Güzel iş. Şimdi biraz gerin.", "breakOverTitle": "Mola bitti", "breakOverBody": "Hazırsan yeni tur seni bekliyor.",
+    "cancelNote": "İptal edilen veya yarıda kalan tur sayılmaz."
+  },
+  "radio": { "title": "Radyo", "play": "Çal", "pause": "Durdur", "next": "Sonraki istasyon", "prev": "Önceki istasyon", "mute": "Sesi kapat", "unmute": "Sesi aç", "volume": "Müzik sesi", "live": "Lofi radyo", "music": "Müzik", "ambient": "Ortam sesi", "ui": "Arayüz sesleri", "placeholder": "Bu istasyonlar koddan üretilen yer tutucu müzik. Gerçek CC0 parçalar assets/audio/ klasörüne eklenince değişecek." },
+  "window": { "title": "Pencere", "hint": "Üzerine gel, pencerede önizle. Seçmek için tıkla.", "scenery": "Manzara", "now": "Şu an", "sunrise": "Gün doğumu", "sunset": "Gün batımı", "temp": "{t}°C", "source": "Kaynak: Open-Meteo", "fixed": "Sabit hava seçili", "lastUpdate": "Son güncelleme {time}", "noData": "Hava bilgisi yok, saate göre açık hava varsayılıyor." },
+  "weather": { "clear": "Açık", "partly": "Parçalı bulutlu", "overcast": "Kapalı", "fog": "Sisli", "lightRain": "Hafif yağmur", "heavyRain": "Sağanak", "thunder": "Gök gürültülü fırtına", "snow": "Kar", "real": "Gerçek hava" },
+  "lamp": { "on": "Lamba açık", "off": "Lamba kapalı", "auto": "Otomatik" },
+  "edit": {
+    "start": "Eşyaları düzenle", "done": "Bitti",
+    "title": "Oda", "rotate": "Döndür", "store": "Depoya kaldır", "required": "Bu eşya zorunlu, depoya kaldırılamaz.", "invalid": "Buraya sığmıyor.",
+    "storage": "Depo", "storageEmpty": "Depo boş.", "place": "Yerleştir", "noSpace": "Odada boş yer yok.", "floor": "Zemin", "wall": "Duvar", "size": "Oda ölçüsü", "nextWall": "Diğer duvara taşı", "hint": "Eşyaya dokun, sürükle. Masa üstü eşyalar masaya oturur."
+  },
+  "settings": {
+    "title": "Ayarlar", "location": "Konum (il)", "timezone": "Saat dilimi", "weather": "Hava", "pomodoro": "Pomodoro süreleri", "focusMin": "Odak", "shortMin": "Kısa mola", "longMin": "Uzun mola", "roundsUntilLong": "Uzun molaya kadar tur",
+    "tabRoom": "Oda", "tabStats": "İstatistik", "tabGeneral": "Genel", "audio": "Ses", "quality": "Görüntü kalitesi", "qAuto": "Otomatik", "qHigh": "Yüksek", "qLow": "Düşük (pil dostu)", "reduceMotion": "Hareketi azalt", "reduceMotionSys": "Sistem ayarı: {v}",
+    "lampMode": "Lamba", "about": "Hakkında", "attribution": "Hava durumu verileri Open-Meteo.com tarafından sağlanır (CC BY 4.0).", "fontTest": "Yazı testi", "resetOnboarding": "Açılış akışını yeniden göster", "devAllItems": "Geliştirici: tüm katalog depoda", "resetAll": "Tüm verileri sil"
+  },
+  "stats": { "title": "İstatistik", "today": "Bugün", "week": "Bu hafta", "rounds": "{n} tur", "focus": "{n} dk odak", "streak": "{n} günlük seri", "shareSoon": "Paylaşılabilir haftalık görsel bir sonraki adımda." },
+  "days": ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"]
+}

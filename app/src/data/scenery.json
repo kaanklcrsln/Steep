@@ -1,0 +1,7 @@
+[
+  { "id": "istanbul", "name": "İstanbul Silueti", "description": "Kubbeler, minareler ve deniz.", "starter": true, "price": { "currency": "coin", "amount": 0 } },
+  { "id": "bogaz", "name": "Boğaz", "description": "Köprü, karşı yaka ve vapur.", "price": { "currency": "coin", "amount": 120 } },
+  { "id": "kapadokya", "name": "Kapadokya", "description": "Peri bacaları ve balonlar.", "price": { "currency": "coin", "amount": 120 } },
+  { "id": "karadeniz", "name": "Karadeniz Yaylası", "description": "Yeşil tepeler, sis ve ahşap ev.", "price": { "currency": "coin", "amount": 120 } },
+  { "id": "apartman", "name": "Şehir Apartmanları", "description": "Karşı apartmanın pencereleri.", "price": { "currency": "coin", "amount": 80 } }
+]

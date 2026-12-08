@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Steep",
+    "slug": "dem",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Pencerende kendi havanı görmek için. Konumun il düzeyine yuvarlanır.",
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1A1620",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Steep",
+      "backgroundColor": "#1A1620",
+      "themeColor": "#1A1620"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Pencerende kendi havanı görmek için. Konumun il düzeyine yuvarlanır."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "backgroundColor": "#1A1620"
+  }
+}

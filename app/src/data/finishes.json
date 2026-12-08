@@ -1,0 +1,16 @@
+[
+  { "id": "floor_parke", "name": "Ahşap Parke", "kind": "floor", "pattern": "parke", "base": "#C08A5A", "accent": "#A0703F", "starter": true, "price": { "currency": "coin", "amount": 0 } },
+  { "id": "floor_mese", "name": "Açık Meşe", "kind": "floor", "pattern": "parke", "base": "#D6AE7E", "accent": "#BF9465", "price": { "currency": "coin", "amount": 4 } },
+  { "id": "floor_ceviz", "name": "Ceviz Parke", "kind": "floor", "pattern": "parke", "base": "#8A5A3C", "accent": "#6E4530", "price": { "currency": "coin", "amount": 6 } },
+  { "id": "floor_karo", "name": "Karo", "kind": "floor", "pattern": "karo", "base": "#D8C6AA", "accent": "#B4553F", "price": { "currency": "coin", "amount": 5 } },
+  { "id": "floor_karo_mavi", "name": "Mavi Karo", "kind": "floor", "pattern": "karo", "base": "#DCD6C8", "accent": "#4F6F94", "price": { "currency": "coin", "amount": 7 } },
+  { "id": "floor_hali", "name": "Halı Kaplama", "kind": "floor", "pattern": "hali", "base": "#8A6E7E", "accent": "#7A5E6E", "price": { "currency": "coin", "amount": 8 } },
+  { "id": "floor_hali_yesil", "name": "Yeşil Halı", "kind": "floor", "pattern": "hali", "base": "#6F8060", "accent": "#5E6E50", "price": { "currency": "coin", "amount": 10 } },
+  { "id": "wall_krem", "name": "Krem Boya", "kind": "wall", "pattern": "boya", "base": "#E3CDB0", "accent": "#E3CDB0", "starter": true, "price": { "currency": "coin", "amount": 0 } },
+  { "id": "wall_adacayi", "name": "Adaçayı Boya", "kind": "wall", "pattern": "boya", "base": "#A9B79A", "accent": "#A9B79A", "price": { "currency": "coin", "amount": 3 } },
+  { "id": "wall_pembe", "name": "Toz Pembe", "kind": "wall", "pattern": "boya", "base": "#E2B9A8", "accent": "#E2B9A8", "price": { "currency": "coin", "amount": 3 } },
+  { "id": "wall_kiremit", "name": "Kiremit", "kind": "wall", "pattern": "boya", "base": "#C77F5E", "accent": "#C77F5E", "price": { "currency": "coin", "amount": 4 } },
+  { "id": "wall_gece", "name": "Gece Mavisi", "kind": "wall", "pattern": "boya", "base": "#4A5878", "accent": "#4A5878", "price": { "currency": "coin", "amount": 5 } },
+  { "id": "wall_cizgili", "name": "Çizgili Duvar Kâğıdı", "kind": "wall", "pattern": "duvar-kagidi", "base": "#E8D5BC", "accent": "#D6A98A", "price": { "currency": "coin", "amount": 8 } },
+  { "id": "wall_cizgili_yesil", "name": "Yeşil Çizgili Kâğıt", "kind": "wall", "pattern": "duvar-kagidi", "base": "#C9D1B4", "accent": "#8A9A5B", "price": { "currency": "coin", "amount": 10 } }
+]

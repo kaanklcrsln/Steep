@@ -1,0 +1,12 @@
+{
+  "_note": "Faz 2'de sunucudan çekilecek. Uygulamayı güncellemeden dengelemek için burada tutuluyor.",
+  "perFocusRound": 10,
+  "earnPerFocusMinute": 0.16,
+  "minFocusMinutesToEarn": 15,
+  "dailyEarnCap": 40,
+  "streakBonus": [
+    { "days": 3, "bonus": 2 },
+    { "days": 7, "bonus": 5 },
+    { "days": 30, "bonus": 15 }
+  ]
+}
